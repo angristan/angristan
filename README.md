@@ -8,6 +8,8 @@ I love building and contributing to open-source projects in my free time. I also
 
 #### Web 🌐
 
+- [Mullvad Relay Map](https://github.com/angristan/mullvad-map): An interactive map of **Mullvad VPN** relay locations, status, listed capacity, and experimental latency estimates.
+- [Meridian](https://github.com/angristan/meridian): Self-hosted, end-to-end encrypted **Obsidian** sync on **Cloudflare**.
 - [Pastekey](https://github.com/angristan/pastekey): Passkey-only, end-to-end encrypted text and file sharing.
 - [Koliko](https://github.com/angristan/koliko): Privacy-first usage analytics for coding agents.
 - [Larafeed](https://github.com/angristan/larafeed): A web-based feed reader for following and organizing RSS feeds.
@@ -25,6 +27,7 @@ These days, I like to use **Cloudflare Workers**, **React**, and **Effect**.
 
 #### Desktop 🖥️
 
+- [Qhostty](https://github.com/angristan/qhostty): An experimental native **Qt 6** frontend for **Ghostty**, built for **KDE Plasma** on Linux.
 - [Netclode](https://github.com/angristan/netclode): A self-hosted coding agent with a native macOS client built in **SwiftUI**.
 - [MacThrottle](https://github.com/angristan/MacThrottle): A **macOS menu bar app** for monitoring thermal throttling, built with **SwiftUI**.
 
