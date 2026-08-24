@@ -33,6 +33,7 @@ These days, I like to use **Cloudflare Workers**, **React**, and **Effect**.
 
 #### Terminal 💻
 
+- [ncda](https://github.com/angristan/ncda): An ncdu-like **Linux TUI** for monitoring live file I/O with **eBPF**, built with **Rust**, **Aya**, and **Ratatui**.
 - [fast-resume](https://github.com/angristan/fast-resume): A full-text search **TUI** for finding and resuming coding sessions, built with **Rust**, **Ratatui**, and **Tantivy**.
 - [pi-extensions](https://github.com/angristan/pi-extensions): A collection of **TypeScript** extensions for the **Pi coding agent**, including UI, workflow, and quality-of-life features.
 - [hue-tui](https://github.com/angristan/hue-tui): A **TUI** to control **Philips Hue** lights, built with **Go** and **Bubble Tea**.
