@@ -6,24 +6,6 @@ I love building and contributing to open-source projects in my free time. I also
 
 ### Projects
 
-#### Web 🌐
-
-- [Larafeed](https://github.com/angristan/larafeed): A web-based feed reader for following and organizing RSS feeds.
-- [Bulla](https://github.com/angristan/bulla): A commenting system for static websites and blogs.
-- [Gongyu](https://github.com/angristan/gongyu): A bookmark manager inspired by Shaarli.
-- [Pastekey](https://github.com/angristan/pastekey): Passkey-only, end-to-end encrypted text and file sharing.
-- [Meridian](https://github.com/angristan/meridian): Self-hosted, end-to-end encrypted Obsidian sync.
-- [Enedis](https://github.com/angristan/enedis): A live, street-level map of power outages reported by Enedis in France.
-- [Koliko](https://github.com/angristan/koliko): Privacy-first usage analytics for coding agents.
-- [Mullvad Relay Map](https://github.com/angristan/mullvad-map): An interactive map of Mullvad VPN relays with latency estimates.
-- [Vélib Pulse](https://github.com/angristan/velib): A map-first view of Vélib’ Métropole availability in Paris.
-
-These days, I like to use **Cloudflare Workers**, **React**, and **Effect**.
-
-#### Mobile 📱
-
-- [Netclode](https://github.com/angristan/netclode): A self-hosted coding agent with a native iOS client built in **SwiftUI**.
-- [firstfm-ios](https://github.com/angristan/firstfm-ios): iOS client for Last.fm written with **Swift** and **SwiftUI**.
 
 #### Desktop 🖥️
 
@@ -40,11 +22,31 @@ These days, I like to use **Cloudflare Workers**, **React**, and **Effect**.
 - [opencode-wakatime](https://github.com/angristan/opencode-wakatime): An **OpenCode plugin** written in **TypeScript** to track code activity in **WakaTime**.
 - [noclaw](https://github.com/angristan/noclaw): A tiny autonomous AI assistant written in **C**, shipping as a single binary with a 324 KB memory footprint. (for the meme)
 
+#### Mobile 📱
+
+- [Netclode](https://github.com/angristan/netclode): A self-hosted coding agent with a native iOS client built in **SwiftUI**.
+- [firstfm-ios](https://github.com/angristan/firstfm-ios): iOS client for Last.fm written with **Swift** and **SwiftUI**.
+
+
 #### Systems and sandboxing 📦
 
 - [Netclode](https://github.com/angristan/netclode): A self-hosted coding environment with sessions isolated in **Kata Containers** microVMs using **Cloud Hypervisor**.
 - [Codebench](https://github.com/codebench-dev/): Code benchmarking platform with **Go** workers running inside **Firecracker** microVMs.
 - [krowl](https://github.com/angristan/krowl): A distributed web crawler in **Go** with durable local storage, consistent-hash sharding, and WARC capture.
+
+#### Web 🌐
+
+- [Larafeed](https://github.com/angristan/larafeed): A web-based feed reader for following and organizing RSS feeds.
+- [Bulla](https://github.com/angristan/bulla): A commenting system for static websites and blogs.
+- [Gongyu](https://github.com/angristan/gongyu): A bookmark manager inspired by Shaarli.
+- [Pastekey](https://github.com/angristan/pastekey): Passkey-only, end-to-end encrypted text and file sharing.
+- [Meridian](https://github.com/angristan/meridian): Self-hosted, end-to-end encrypted Obsidian sync.
+- [Enedis](https://github.com/angristan/enedis): A live, street-level map of power outages reported by Enedis in France.
+- [Koliko](https://github.com/angristan/koliko): Privacy-first usage analytics for coding agents.
+- [Mullvad Relay Map](https://github.com/angristan/mullvad-map): An interactive map of Mullvad VPN relays with latency estimates.
+- [Vélib Pulse](https://github.com/angristan/velib): A map-first view of Vélib’ Métropole availability in Paris.
+
+These days, I like to use **Cloudflare Workers**, **React**, and **Effect**.
 
 #### Home automation 🏡
 
