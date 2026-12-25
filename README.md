@@ -9,6 +9,7 @@ I love building and contributing to open-source projects in my free time. I also
 
 #### Desktop 🖥️
 
+- [Afterglow](https://github.com/angristan/afterglow): A **macOS menu bar app** that syncs **Philips Hue** lights with the colors on your screen.
 - [Qhostty](https://github.com/angristan/qhostty): An experimental native **Qt 6** frontend for **Ghostty**, built for **KDE Plasma** on Linux.
 - [Netclode](https://github.com/angristan/netclode): A self-hosted coding agent with a native macOS client built in **SwiftUI**.
 - [MacThrottle](https://github.com/angristan/MacThrottle): A **macOS menu bar app** for monitoring thermal throttling, built with **SwiftUI**.
